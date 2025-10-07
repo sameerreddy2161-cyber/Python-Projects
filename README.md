@@ -1,4 +1,4 @@
-# 🐍 Python Projects by Shivashankar
+# 🐍 Python Projects 
 
 ![GitHub stars](https://img.shields.io/github/stars/Shivashankar-2023/Python-Projects?style=flat-square)
 ![GitHub forks](https://img.shields.io/github/forks/Shivashankar-2023/Python-Projects?style=flat-square)
