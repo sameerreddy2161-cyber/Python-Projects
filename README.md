@@ -125,12 +125,6 @@ Contributions are welcome!
 
 ---
 
-## 📄 License
-
-This repository is licensed under the **MIT License**.
-
----
-
 🌟 If you like these projects, don’t forget to **star ⭐ this repo**!
 
 ---
