@@ -8,7 +8,7 @@
 A collection of **fun and practical Python projects** — from mini-games 🎮 to console applications 🖥️.
 Each project is built to learn, practice, and explore **Python fundamentals, OOP, and problem solving**.
 
----
+--
 
 ## 📚 Table of Contents
 
